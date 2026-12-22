@@ -1,0 +1,5 @@
+- name: Test my CentOS VM
+  hosts: lab
+  tasks:
+    - name: Check that Ansible works
+      ansible.builtin.ping:
